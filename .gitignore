@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Trazas y artefactos de análisis
+*.pftrace
+*.perfetto-trace
+*.pb
+*.pftxt
+*.db
+*.json.gz
+traces/
+perfetto_analysis_report.md
+
+# SO
+Thumbs.db
+.DS_Store
+desktop.ini
